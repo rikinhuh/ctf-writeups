@@ -22,11 +22,6 @@ getting a foothold, then privilege escalation.
 5. **Escalate privileges:** SUID binaries, sudo rights, escaping restricted shells, GTFOBins.
 6. **Write it up** so someone else can follow it.
 
-## Coming next
-
-AI / LLM security labs and writeups (Gandalf, Crucible, Gray Swan Arena). See
-[ai-security-journey](https://github.com/rikinhuh/ai-security-journey).
-
 ---
 
 All machines were solved in intentionally vulnerable lab environments (VulnHub, TryHackMe).
